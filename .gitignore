@@ -1,8 +1,9 @@
 
 
 # dependencies
-./backend/node_modules/
-./frontend/node_modules/
+./backend/node_modules
+./frontend/node_modules
+/node_modules
 /.pnp
 .pnp.js
 .yarn/install-state.gz
@@ -29,6 +30,8 @@ yarn-error.log*
 # local env files
 .env*.local
 .env
+./backend/.env
+./frontend/.env
 
 # vercel
 .vercel
